@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shellora"
+version = "1.0.0"
+description = "A safety-first AI command assistant for Termux and Linux. Describe a task, review the command, run it."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Nabil Rahman" }]
+keywords = ["termux", "android", "cli", "ai", "shell", "assistant", "terminal", "command-line"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: System :: Shells",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Nabil-Official/Shellora"
+Issues = "https://github.com/Nabil-Official/Shellora/issues"
+Changelog = "https://github.com/Nabil-Official/Shellora/blob/main/CHANGELOG.md"
+
+[project.scripts]
+shellora = "shellora.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

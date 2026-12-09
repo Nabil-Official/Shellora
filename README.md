@@ -34,9 +34,9 @@ $ shellora "show the 10 biggest files in my home folder"
 Shellora never runs anything without your approval, and it grades every
 command before showing it to you.
 
-<!-- Add a real screenshot from your phone here, then remove these comment marks:
-<p align="center"><img src="docs/screenshot.png" width="320" alt="Shellora running in Termux"></p>
--->
+## Terminal Demo
+
+![Shellora Demo](assets/shellora_terminal_demo.gif)
 
 ## Why Shellora
 

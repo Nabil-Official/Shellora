@@ -270,21 +270,6 @@ mock API server, so no API key is needed.
   things. AI models can also be wrong. Read every command before you run it.
 - Commands run with your own user permissions.
 
-## Roadmap
-
-- [x] Ask, review, confirm, run
-- [x] Rule-based risk analysis with a hard stop for dangerous commands
-- [x] Any OpenAI-compatible provider, including local Ollama
-- [x] Impact preview before running a command
-- [x] Conversation memory for follow-up requests
-- [x] Profiles with automatic backup providers
-- [x] `shellora doctor` and first-run guided setup
-- [x] `shellora fix`: explain and repair the last failed command
-- [x] `shellora explain "<command>"`: break a command down piece by piece
-- [ ] History and answer caching
-- [ ] Offline fallback for common tasks
-- [ ] Multi-step agent mode with per-step approval
-
 ## Uninstall
 
 ```bash
